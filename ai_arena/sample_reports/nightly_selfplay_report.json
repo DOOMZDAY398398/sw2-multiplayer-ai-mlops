@@ -1,0 +1,30 @@
+{
+  "id": "20261215t180214068838-selfplay",
+  "kind": "selfplay",
+  "at": "2026-12-15T18:02:14+00:00",
+  "summary": {
+    "date": "2026-12-16",
+    "completed_matches": 39,
+    "incomplete_matches": 2,
+    "candidate_version": "20261209t064031666110",
+    "record_vs_baseline": {
+      "wins": 16,
+      "losses": 17,
+      "draws": 6,
+      "kill_share_pct": 49.0,
+      "day_over_day_pp": 0.1
+    },
+    "deaths_analyzed": 304,
+    "failure_attribution": {
+      "heal_ready_unused": 206,
+      "low_hp_no_cover_retreat": 103,
+      "exposed_to_opponent_beam": 136,
+      "hit_while_occluded": 179,
+      "self_shot_blocked_by_wall": 0,
+      "dash_into_active_ghost": 8,
+      "shield_ready_unused": 0,
+      "other": 11
+    }
+  },
+  "text": "2026-12-16 自练，完成 39 局，未完成 2 局。\n地图 血染黄沙 8 局、丛林风光 8 局、冰封山谷 8 局、热浪滚滚 8 局、废弃空间站 7 局。\n记录 304 次死亡。候选 20261209t064031666110 对当前 baseline，16 胜 17 负 6 平，击杀占比 49.0%（较前日 +0.1 个百分点）。\n失误归因：治愈可用未用 206 次、低血量未撤掩体 103 次、穿过光束 136 次、隔墙受击 179 次、幽灵未破冲刺 8 次、护盾未开 0 次、隔墙空枪 0 次、其他 11 次。"
+}

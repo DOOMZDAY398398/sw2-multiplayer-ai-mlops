@@ -1,0 +1,40 @@
+{
+  "current": "baseline",
+  "previous": null,
+  "candidate": {
+    "version": "20261209t064031666110",
+    "sha256": "498b968175dda82fbd0564e2d088d8a068fd248e9c04c5124c1f9f19ace05a10",
+    "usable": true,
+    "base": "baseline",
+    "started_at": 1796994446.8438776
+  },
+  "queued": {
+    "version": "20261215t190041026443",
+    "sha256": "b8e39346ce9488a0a9c0240918864714575dffe318055fb96d64d2f6746cbd29",
+    "usable": true
+  },
+  "last_training_rounds": 480,
+  "night": "2026-12-16",
+  "promoted_at": null,
+  "promotion": null,
+  "health_epoch": "initial",
+  "evaluation": {
+    "version": "20261209t064031666110",
+    "pairs": 1,
+    "current_n": 9,
+    "candidate_n": 8,
+    "current": [
+      0.6666666666666666,
+      0.7222222222222222,
+      null
+    ],
+    "candidate": [
+      0.5666666666666667,
+      0.9115646258503401,
+      null
+    ],
+    "kill_delta": -0.09999999999999998,
+    "kill_ci": null,
+    "result": "continuing_evaluation"
+  }
+}

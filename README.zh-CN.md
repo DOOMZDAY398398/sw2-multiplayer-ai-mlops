@@ -1,6 +1,6 @@
 # 多端兼容联机服务端、AI 遥测 MLOps 与多 Agent 工程协作平台
 
-![Tests](https://img.shields.io/badge/单元测试-11%2F11%20Passing-22c55e)
+[![CI](https://github.com/DOOMZDAY398398/sw2-multiplayer-ai-mlops/actions/workflows/ci.yml/badge.svg)](https://github.com/DOOMZDAY398398/sw2-multiplayer-ai-mlops/actions/workflows/ci.yml)
 [![Live Dashboard](https://img.shields.io/badge/在线数据看板-GitHub%20Pages-0ea5e9)](https://doomzday398398.github.io/sw2-multiplayer-ai-mlops/)
 [![1页英文简报 PDF](https://img.shields.io/badge/1页英文简报-PDF-f97316)](docs/Independent-Project-Portfolio.pdf)
 

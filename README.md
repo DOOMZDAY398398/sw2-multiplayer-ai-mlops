@@ -1,6 +1,6 @@
 # Multiplayer Server, Telemetry MLOps & Multi-Agent Delivery Platform
 
-![Tests](https://img.shields.io/badge/Unit%20Tests-11%2F11%20Passing-22c55e)
+[![CI](https://github.com/DOOMZDAY398398/sw2-multiplayer-ai-mlops/actions/workflows/ci.yml/badge.svg)](https://github.com/DOOMZDAY398398/sw2-multiplayer-ai-mlops/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/Python-3.10%2B%20(stdlib%20only)-3776AB?logo=python&logoColor=white)
 ![License](https://img.shields.io/badge/License-MIT-22c55e)
 [![Live Dashboard](https://img.shields.io/badge/Live%20Dashboard-GitHub%20Pages-0ea5e9)](https://doomzday398398.github.io/sw2-multiplayer-ai-mlops/)

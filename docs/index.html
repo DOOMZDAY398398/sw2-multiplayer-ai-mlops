@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>SW2 Multiplayer AI &amp; MLOps · Interactive Showcase</title>
+  <style>
+    :root { --bg: #0b1220; --card: #111c30; --border: #1e293b; --text: #f8fafc; --muted: #94a3b8; --accent: #2dd4bf; --blue: #38bdf8; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--text); font: 15px/1.65 system-ui, -apple-system, Segoe UI, Roboto, sans-serif; }
+    main { max-width: 1020px; margin: 0 auto; padding: 36px 20px 64px; }
+    header { border-bottom: 1px solid var(--border); padding-bottom: 24px; margin-bottom: 28px; }
+    .eyebrow { color: var(--accent); font-size: 12px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; }
+    h1 { font-size: clamp(24px, 3.6vw, 36px); margin: 8px 0 10px; line-height: 1.2; }
+    p.lead { color: var(--muted); max-width: 780px; margin: 0 0 18px; }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; }
+    .btn { display: inline-block; padding: 10px 16px; border-radius: 8px; text-decoration: none; font-weight: 600; font-size: 14px; }
+    .btn-primary { background: var(--accent); color: #042f2e; }
+    .btn-secondary { background: var(--card); color: var(--text); border: 1px solid #334155; }
+    section { margin-bottom: 28px; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 18px; }
+    .card h2 { font-size: 17px; margin: 0 0 12px; color: var(--text); }
+    .card img { width: 100%; height: auto; border-radius: 10px; display: block; }
+    footer { color: #64748b; font-size: 13px; border-top: 1px solid var(--border); padding-top: 18px; }
+    footer a { color: var(--blue); text-decoration: none; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div class="eyebrow">Independent Production Portfolio · Live v0.5.3</div>
+      <h1>Multiplayer PvP Server Analytics, Telemetry MLOps &amp; Multi-Agent Hub</h1>
+      <p class="lead">Sanitized visual telemetry and MLOps evaluation dashboard backed by 9.6M local frame samples, 1.13M server trajectory frames, 15 nightly spatial-temporal models, and 835 automated self-play evaluation matches.</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="./dahlia-telemetry-dashboard.html">Open Full Interactive Telemetry Report →</a>
+        <a class="btn btn-secondary" href="https://github.com/DOOMZDAY398398/sw2-multiplayer-ai-mlops">View Source &amp; Architecture on GitHub</a>
+      </div>
+    </header>
+
+    <section class="card">
+      <h2>1. PvP Combat Telemetry &amp; Spatial Trajectory Overview</h2>
+      <img src="./images/telemetry-overview.svg" alt="Dahlia PvP Telemetry & Spatial Trajectory Dataset">
+    </section>
+
+    <section class="card">
+      <h2>2. Nightly Offline Training, Self-Play A/B Gate &amp; Error Attribution</h2>
+      <img src="./images/mlops-trends.svg" alt="Nightly Offline Training, Self-Play A/B Gate & Error Attribution">
+    </section>
+
+    <footer>
+      Sanitized portfolio showcase by <a href="https://github.com/DOOMZDAY398398">DOOMZDAY398398</a>. Game binaries, server credentials, and player identities are excluded for IP and privacy compliance.
+    </footer>
+  </main>
+</body>
+</html>

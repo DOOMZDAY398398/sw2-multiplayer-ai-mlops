@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 450" width="960" height="450" font-family="system-ui,-apple-system,Segoe UI,Roboto,sans-serif">
+  <rect width="960" height="450" rx="14" fill="#0f172a"/>
+  <rect x="0" y="0" width="960" height="5" rx="2" fill="#14b8a6"/>
+
+  <text x="28" y="36" font-size="18" font-weight="700" fill="#f8fafc">Dahlia PvP Telemetry &amp; Spatial Trajectory Dataset</text>
+  <text x="28" y="55" font-size="12" fill="#94a3b8">Verified production snapshot (Dec 2026) · 14 PvP maps · 2,533 local recordings · Sanitized public view</text>
+
+  <!-- KPI Cards -->
+  <g transform="translate(28,72)">
+    <rect width="214" height="62" rx="10" fill="#1e293b" stroke="#334155"/>
+    <text x="14" y="23" font-size="11" fill="#94a3b8">DEDUPLICATED SERVER MATCHES</text>
+    <text x="14" y="49" font-size="24" font-weight="700" fill="#2dd4bf">556</text>
+
+    <rect x="230" width="214" height="62" rx="10" fill="#1e293b" stroke="#334155"/>
+    <text x="244" y="23" font-size="11" fill="#94a3b8">SERVER TRAJECTORY FRAMES</text>
+    <text x="244" y="49" font-size="24" font-weight="700" fill="#2dd4bf">1,133,065</text>
+
+    <rect x="460" width="214" height="62" rx="10" fill="#1e293b" stroke="#334155"/>
+    <text x="474" y="23" font-size="11" fill="#94a3b8">LOCAL FRAME-BY-FRAME SAMPLES</text>
+    <text x="474" y="49" font-size="24" font-weight="700" fill="#38bdf8">9,602,619</text>
+
+    <rect x="690" width="214" height="62" rx="10" fill="#1e293b" stroke="#334155"/>
+    <text x="704" y="23" font-size="11" fill="#94a3b8">0.5s MOVEMENT PREDICTION LABELS</text>
+    <text x="704" y="49" font-size="24" font-weight="700" fill="#fb923c">199,581</text>
+  </g>
+
+  <!-- Left Panel: Trajectory -->
+  <rect x="28" y="150" width="466" height="276" rx="10" fill="#111c30" stroke="#1e293b"/>
+  <text x="44" y="174" font-size="13.5" font-weight="600" fill="#f8fafc">Recorded X/Z Movement Trajectory (Ice Valley · 24.4s / 120 frames)</text>
+  <svg x="44" y="184" width="434" height="202" viewBox="0 0 640 292">
+    <rect width="640" height="292" rx="8" fill="#0b242c"/>
+    <g stroke="#163c47" stroke-width="1">
+      <line x1="0" y1="73" x2="640" y2="73"/><line x1="0" y1="146" x2="640" y2="146"/><line x1="0" y1="219" x2="640" y2="219"/>
+      <line x1="160" y1="0" x2="160" y2="292"/><line x1="320" y1="0" x2="320" y2="292"/><line x1="480" y1="0" x2="480" y2="292"/>
+    </g>
+    <polyline points="348.4,28.5 348.4,28.5 348.4,28.5 348.4,28.5 348.4,28.5 348.4,28.5 348.4,28.5 348.4,28.5 348.4,28.5 348.4,28.5 348.4,28.5 348.4,28.5 348.4,28.5 348.4,30.7 347.4,35.0 347.4,35.0 347.4,35.0 347.4,35.0 346.3,36.0 344.1,45.7 344.1,47.8 344.1,47.8 344.1,47.8 344.1,47.8 344.1,47.8 342.0,46.8 332.3,48.9 331.3,55.3 340.9,51.1 349.5,46.8 358.1,50.0 351.6,57.5 349.5,63.9 358.1,63.9 366.7,59.6 376.3,54.3 386.0,52.1 395.6,50.0 403.1,56.4 412.8,58.6 421.4,62.9 431.0,65.0 438.6,70.4 446.1,77.9 452.5,85.4 455.7,95.0 456.8,104.7 457.9,114.4 455.7,122.9 452.5,131.5 450.4,142.2 442.8,147.6 434.3,153.0 424.6,154.0 416.0,156.2 406.4,153.0 399.9,154.0 392.4,155.1 383.8,155.1 373.1,156.2 363.5,156.2 353.8,157.3 344.1,154.0 335.6,149.8 325.9,146.5 316.2,145.5 306.6,143.3 300.2,147.6 292.6,151.9 283.0,151.9 273.3,150.8 262.6,149.8 252.9,151.9 243.3,155.1 234.7,160.5 229.3,168.0 221.8,175.5 212.2,173.4 204.7,175.5 203.6,183.0 202.5,193.7 202.5,203.4 199.3,213.1 198.2,220.6 198.2,228.1 201.4,234.5 200.4,240.9 197.2,247.4 192.9,252.7 186.4,250.6 188.6,244.2 190.7,237.7 187.5,231.3 183.2,227.0 182.1,219.5 183.2,213.1 190.7,195.9 191.8,179.8 191.8,185.2 192.9,191.6 191.8,199.1 187.5,204.5 183.2,208.8 188.6,214.1 189.6,220.6 193.9,225.9 198.2,231.3 203.6,235.6 203.6,242.0 200.4,248.5 201.4,254.9 203.6,262.4 202.5,263.5 202.5,263.5 202.5,263.5 202.5,263.5 202.5,263.5 202.5,263.5 202.5,263.5 202.5,263.5" fill="none" stroke="#2dd4bf" stroke-width="4" stroke-linejoin="round"/>
+    <circle cx="399.9" cy="154.0" r="5.5" fill="#fb923c" stroke="#0f172a" stroke-width="1.2"/>
+<circle cx="392.4" cy="155.1" r="5.5" fill="#fb923c" stroke="#0f172a" stroke-width="1.2"/>
+<circle cx="383.8" cy="155.1" r="5.5" fill="#fb923c" stroke="#0f172a" stroke-width="1.2"/>
+<circle cx="300.2" cy="147.6" r="5.5" fill="#fb923c" stroke="#0f172a" stroke-width="1.2"/>
+<circle cx="204.7" cy="175.5" r="5.5" fill="#fb923c" stroke="#0f172a" stroke-width="1.2"/>
+<circle cx="201.4" cy="234.5" r="5.5" fill="#fb923c" stroke="#0f172a" stroke-width="1.2"/>
+<circle cx="190.7" cy="237.7" r="5.5" fill="#fb923c" stroke="#0f172a" stroke-width="1.2"/>
+<circle cx="190.7" cy="195.9" r="5.5" fill="#fb923c" stroke="#0f172a" stroke-width="1.2"/>
+<circle cx="187.5" cy="204.5" r="5.5" fill="#fb923c" stroke="#0f172a" stroke-width="1.2"/>
+<circle cx="189.6" cy="220.6" r="5.5" fill="#fb923c" stroke="#0f172a" stroke-width="1.2"/>
+<circle cx="203.6" cy="242.0" r="5.5" fill="#fb923c" stroke="#0f172a" stroke-width="1.2"/>
+    <circle cx="348.4" cy="28.5" r="8" fill="#4ade80" stroke="#0f172a" stroke-width="2"/>
+    <circle cx="202.5" cy="263.5" r="8" fill="#f8fafc" stroke="#0f172a" stroke-width="2"/>
+  </svg>
+  <g transform="translate(44,404)" font-size="11" fill="#94a3b8">
+    <circle cx="6" cy="-4" r="4.5" fill="#4ade80"/><text x="16" y="0">Start</text>
+    <circle cx="62" cy="-4" r="4.5" fill="#f8fafc"/><text x="72" y="0">End</text>
+    <circle cx="114" cy="-4" r="4.5" fill="#fb923c"/><text x="124" y="0">Shot fired (11 shots)</text>
+    <text x="260" y="0" fill="#64748b">Top-down X/Z projection</text>
+  </g>
+
+  <!-- Right Panel: Top Maps -->
+  <rect x="506" y="150" width="426" height="276" rx="10" fill="#111c30" stroke="#1e293b"/>
+  <text x="520" y="170" font-size="13.5" font-weight="600" fill="#f8fafc">Top 8 Maps by Server Trajectory Frames (of 14 Maps)</text>
+  <text x="520" y="191" font-size="11.5" fill="#cbd5e1">Ice Valley (Map 03)</text><rect x="692" y="178" width="228" height="16" rx="4" fill="#1e293b"/><rect x="692" y="178" width="228.0" height="16" rx="4" fill="#2dd4bf"/><text x="916" y="190" font-size="10.5" fill="#f8fafc" text-anchor="end">347,023</text><text x="520" y="221" font-size="11.5" fill="#cbd5e1">Abandoned Station (Map 05)</text><rect x="692" y="208" width="228" height="16" rx="4" fill="#1e293b"/><rect x="692" y="208" width="146.5" height="16" rx="4" fill="#2dd4bf"/><text x="916" y="220" font-size="10.5" fill="#f8fafc" text-anchor="end">223,037</text><text x="520" y="251" font-size="11.5" fill="#cbd5e1">Blood Sand (Map 01)</text><rect x="692" y="238" width="228" height="16" rx="4" fill="#1e293b"/><rect x="692" y="238" width="143.2" height="16" rx="4" fill="#2dd4bf"/><text x="916" y="250" font-size="10.5" fill="#f8fafc" text-anchor="end">217,995</text><text x="520" y="281" font-size="11.5" fill="#cbd5e1">Jungle (Map 02)</text><rect x="692" y="268" width="228" height="16" rx="4" fill="#1e293b"/><rect x="692" y="268" width="105.5" height="16" rx="4" fill="#2dd4bf"/><text x="916" y="280" font-size="10.5" fill="#f8fafc" text-anchor="end">160,645</text><text x="520" y="311" font-size="11.5" fill="#cbd5e1">Heatwave (Map 04)</text><rect x="692" y="298" width="228" height="16" rx="4" fill="#1e293b"/><rect x="692" y="298" width="34.2" height="16" rx="4" fill="#2dd4bf"/><text x="916" y="310" font-size="10.5" fill="#f8fafc" text-anchor="end">52,071</text><text x="520" y="341" font-size="11.5" fill="#cbd5e1">Garage (Map 103)</text><rect x="692" y="328" width="228" height="16" rx="4" fill="#1e293b"/><rect x="692" y="328" width="19.7" height="16" rx="4" fill="#2dd4bf"/><text x="916" y="340" font-size="10.5" fill="#f8fafc" text-anchor="end">30,020</text><text x="520" y="371" font-size="11.5" fill="#cbd5e1">Airbase (Map 104)</text><rect x="692" y="358" width="228" height="16" rx="4" fill="#1e293b"/><rect x="692" y="358" width="17.0" height="16" rx="4" fill="#2dd4bf"/><text x="916" y="370" font-size="10.5" fill="#f8fafc" text-anchor="end">25,921</text><text x="520" y="401" font-size="11.5" fill="#cbd5e1">Dead House (Map 06)</text><rect x="692" y="388" width="228" height="16" rx="4" fill="#1e293b"/><rect x="692" y="388" width="9.6" height="16" rx="4" fill="#2dd4bf"/><text x="916" y="400" font-size="10.5" fill="#f8fafc" text-anchor="end">14,612</text>
+</svg>

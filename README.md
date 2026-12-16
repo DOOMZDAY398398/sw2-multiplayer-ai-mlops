@@ -1,8 +1,21 @@
 # Multiplayer Server, Telemetry MLOps & Multi-Agent Delivery Platform
 
-> **Portfolio Showcase Repository** — Sanitized core modules, MLOps evaluation pipelines, architecture documentation, and verified telemetry snapshots extracted from a live independent production project (**v0.5.3**, Windows Build 54 / Android versionCode 60 / legacy iOS cross-play).
+![Tests](https://img.shields.io/badge/Unit%20Tests-7%2F7%20Passing-22c55e)
+![Python](https://img.shields.io/badge/Python-3.10%2B%20(stdlib%20only)-3776AB?logo=python&logoColor=white)
+![License](https://img.shields.io/badge/License-MIT-22c55e)
+[![Live Dashboard](https://img.shields.io/badge/Live%20Dashboard-GitHub%20Pages-0ea5e9)](https://doomzday398398.github.io/sw2-multiplayer-ai-mlops/)
+
+> **Portfolio Showcase Repository** ([中文版说明](README.zh-CN.md) · [Interactive Web Dashboard](https://doomzday398398.github.io/sw2-multiplayer-ai-mlops/)) — Sanitized core modules, MLOps evaluation pipelines, architecture documentation, and verified telemetry snapshots extracted from a live independent production project (**v0.5.3**, Windows Build 54 / Android versionCode 60 / legacy iOS cross-play).
 >
-> *Compliance & Privacy Note:* Game client binaries, proprietary assets, server IP addresses, signing keys, and real player records are intentionally excluded from this public repository. All included code is original Python (standard library only) and passes automated unit tests locally.
+> *Compliance & Privacy Note:* Game client binaries, proprietary assets, server IP addresses, signing keys, and real player records are intentionally excluded from this public repository. All included code is original Python (standard library only) and passes automated CI tests.
+
+---
+
+## Visual Evidence: Telemetry Dataset & Nightly MLOps Loop
+
+![Dahlia PvP Telemetry & Spatial Trajectory Dataset](docs/images/telemetry-overview.svg)
+
+![Nightly Offline Training, Self-Play A/B Gate & Error Attribution](docs/images/mlops-trends.svg)
 
 ---
 

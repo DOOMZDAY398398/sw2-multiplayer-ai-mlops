@@ -1,8 +1,17 @@
 # 多端兼容联机服务端、AI 遥测 MLOps 与多 Agent 工程协作平台
 
-[English README](README.md)
+![Tests](https://img.shields.io/badge/单元测试-7%2F7%20Passing-22c55e)
+[![Live Dashboard](https://img.shields.io/badge/在线数据看板-GitHub%20Pages-0ea5e9)](https://doomzday398398.github.io/sw2-multiplayer-ai-mlops/)
+
+[English README](README.md) · [在线交互式数据看板](https://doomzday398398.github.io/sw2-multiplayer-ai-mlops/)
 
 > **公开脱敏展示仓库**：本项目由独立开发者主导设计、云端部署并持续运维，现网已迭代至 **v0.5.3（Windows Build 54 / Android 60 / 旧 iOS 互通）**。本仓库精选并脱敏了核心原创模块、AI 离线学习与自对战评估管线、多 Agent 协作站及单元测试；为严格遵守版权与隐私规范，不包含游戏客户端、商业资源、服务器地址、密钥及真实玩家数据。
+
+## 可视化实证：960 万帧遥测数据与每日 MLOps 闭环
+
+![Dahlia PvP 遥测数据与空间轨迹](docs/images/telemetry-overview.svg)
+
+![每日离线训练、自对战门禁与阵亡归因](docs/images/mlops-trends.svg)
 
 ## 核心可核验成果（截至 v0.5.3）
 

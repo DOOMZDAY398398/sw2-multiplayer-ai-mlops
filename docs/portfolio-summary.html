@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Independent Project Portfolio — Multiplayer Server, Telemetry MLOps &amp; Multi-Agent Hub</title>
+  <style>
+    @page { size: A4; margin: 7mm 9mm; }
+    * { box-sizing: border-box; }
+    body { margin: 0; color: #0f172a; font: 8.6pt/1.35 system-ui, -apple-system, Segoe UI, Roboto, sans-serif; background: #fff; }
+    .header { display: flex; justify-content: space-between; align-items: flex-end; border-bottom: 2px solid #0f766e; padding-bottom: 5px; margin-bottom: 6px; }
+    .title h1 { font-size: 13.5pt; margin: 0 0 2px; color: #0f172a; letter-spacing: -0.01em; }
+    .title .sub { font-size: 8.2pt; color: #475569; }
+    .links { text-align: right; font-size: 7.8pt; color: #334155; line-height: 1.4; }
+    .links a { color: #0369a1; text-decoration: none; font-weight: 600; }
+    .summary { background: #f8fafc; border-left: 3px solid #14b8a6; padding: 5px 8px; margin-bottom: 6px; font-size: 8.3pt; color: #1e293b; }
+    .kpis { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; margin-bottom: 6px; }
+    .kpi { border: 1px solid #cbd5e1; border-radius: 5px; padding: 4px 7px; background: #ffffff; }
+    .kpi .num { font-size: 12pt; font-weight: 800; color: #0f766e; line-height: 1.15; }
+    .kpi .lbl { font-size: 7pt; color: #64748b; text-transform: uppercase; letter-spacing: 0.02em; }
+    h2 { font-size: 9.4pt; margin: 5px 0 4px; color: #0f172a; border-bottom: 1px solid #e2e8f0; padding-bottom: 2px; }
+    .pillars { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; margin-bottom: 6px; }
+    .box { border: 1px solid #e2e8f0; border-radius: 5px; padding: 5px 7px; font-size: 7.9pt; }
+    .box strong { color: #0f172a; display: block; margin-bottom: 2px; font-size: 8.3pt; }
+    .box ul { margin: 0; padding-left: 13px; color: #334155; }
+    .box li { margin-bottom: 1.5px; }
+    .charts { display: grid; grid-template-columns: 1fr; gap: 4px; margin-bottom: 4px; justify-items: center; }
+    .charts img { width: 72%; height: auto; border-radius: 5px; display: block; }
+    .footer { font-size: 7.3pt; color: #64748b; border-top: 1px solid #e2e8f0; padding-top: 4px; display: flex; justify-content: space-between; }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <div class="title">
+      <h1>Compatible Multiplayer Server, Telemetry MLOps &amp; Multi-Agent Platform</h1>
+      <div class="sub"><strong>Independent Project Statement &amp; Technical Brief</strong> · Solo Developer &amp; Release Owner · Live Production v0.5.3</div>
+    </div>
+    <div class="links">
+      GitHub: <a href="https://github.com/DOOMZDAY398398/sw2-multiplayer-ai-mlops">github.com/DOOMZDAY398398/sw2-multiplayer-ai-mlops</a><br>
+      Dashboard: <a href="https://doomzday398398.github.io/sw2-multiplayer-ai-mlops/">doomzday398398.github.io/sw2-multiplayer-ai-mlops</a>
+    </div>
+  </div>
+
+  <div class="summary">
+    <strong>Project Scope &amp; Role:</strong> Independently architected, deployed on self-funded cloud infrastructure, and continuously maintained a cross-platform PvP compatible multiplayer server (Windows Build 54 / Android 60 / legacy iOS), a 9.6M-frame combat telemetry &amp; automated self-play MLOps loop, and a cross-machine multi-agent coordination hub using AI-assisted software engineering. Owned architecture, automated test gates, statistical model promotion rules, and live production releases.
+  </div>
+
+  <div class="kpis">
+    <div class="kpi"><div class="num">26,581 LOC</div><div class="lbl">12.8k Server + 13.7k Tests (>1:1)</div></div>
+    <div class="kpi"><div class="num">9,602,619</div><div class="lbl">Local Telemetry Frame Samples</div></div>
+    <div class="kpi"><div class="num">835 Matches</div><div class="lbl">Automated Self-Play A/B Arena</div></div>
+    <div class="kpi"><div class="num">1,223 Logs</div><div class="lbl">Cross-Machine Agent Handoffs</div></div>
+  </div>
+
+  <div class="pillars">
+    <div class="box">
+      <strong>1. Spatial-Temporal Modeling &amp; Nightly MLOps (<code>ai_arena/</code>)</strong>
+      <ul>
+        <li>Trains nightly 3D voxel (4×3×4) movement models across 0.5s / 1.0s / 1.5s horizons (15 checkpoints, 52.0 → 98.7 MB), compiled into 36 KB SHA-256 wire tables.</li>
+        <li>Champion/Challenger promotion gate enforces stratified A/B pairing, Δ ≥ +8pp (CI &gt; 0), 7-class death failure attribution, and automated post-promotion rollback.</li>
+      </ul>
+    </div>
+    <div class="box">
+      <strong>2. Multi-Agent Coordination Hub (<code>agent_station/</code>)</strong>
+      <ul>
+        <li>Coordinates multiple AI coding agents across Windows &amp; macOS via restricted Ed25519 SSH forced commands and an append-only SQLite transactional release ledger.</li>
+        <li>Enforces strict separation between implementation, regression verification, and idempotent semantic patch registration (<code>0.5.1 → 0.5.3</code>).</li>
+      </ul>
+    </div>
+    <div class="box">
+      <strong>3. Authoritative PvP Analytics (<code>server_analytics/</code>)</strong>
+      <ul>
+        <li>Accumulates cross-platform combat metrics (weapon held time, sniper cooldowns, 200ms hit dedup, damage &amp; kills) in memory with async SQLite WAL flushing.</li>
+        <li>Isolates Human-vs-Human from Human-vs-AI metrics and merges multi-device accounts without blocking the room combat loop.</li>
+      </ul>
+    </div>
+    <div class="box">
+      <strong>4. Deterministic Release &amp; QA Engineering (<code>release_engineering/</code>)</strong>
+      <ul>
+        <li>269+ automated server regression &amp; 20Hz golden replay tests; deterministic rebuild checks across 4,852 PC &amp; 5,252 Android artifacts via canonical tree hashes.</li>
+        <li>Symlink-escape-proof manifest verifier and Python <code>sys.addaudithook</code> hermetic build guard; signed delta updates with automatic rollback snapshots.</li>
+      </ul>
+    </div>
+  </div>
+
+  <h2>Verified Production Visual Evidence (Sanitized Telemetry &amp; 15-Day MLOps History)</h2>
+  <div class="charts">
+    <img src="./images/telemetry-overview.svg" alt="Telemetry Overview">
+    <img src="./images/mlops-trends.svg" alt="MLOps Trends">
+  </div>
+
+  <div class="footer">
+    <span>Verification: All public showcase modules use Python 3.10+ stdlib only and pass 11/11 automated unit tests locally.</span>
+    <span>Compliance: Client binaries, game assets, credentials, and real player data are excluded.</span>
+  </div>
+</body>
+</html>

@@ -1,9 +1,10 @@
 # Multiplayer Server, Telemetry MLOps & Multi-Agent Delivery Platform
 
-![Tests](https://img.shields.io/badge/Unit%20Tests-7%2F7%20Passing-22c55e)
+![Tests](https://img.shields.io/badge/Unit%20Tests-11%2F11%20Passing-22c55e)
 ![Python](https://img.shields.io/badge/Python-3.10%2B%20(stdlib%20only)-3776AB?logo=python&logoColor=white)
 ![License](https://img.shields.io/badge/License-MIT-22c55e)
 [![Live Dashboard](https://img.shields.io/badge/Live%20Dashboard-GitHub%20Pages-0ea5e9)](https://doomzday398398.github.io/sw2-multiplayer-ai-mlops/)
+[![1-Page Brief PDF](https://img.shields.io/badge/1--Page%20Brief-PDF-f97316)](docs/Independent-Project-Portfolio.pdf)
 
 > **Portfolio Showcase Repository** ([中文版说明](README.zh-CN.md) · [Interactive Web Dashboard](https://doomzday398398.github.io/sw2-multiplayer-ai-mlops/)) — Sanitized core modules, MLOps evaluation pipelines, architecture documentation, and verified telemetry snapshots extracted from a live independent production project (**v0.5.3**, Windows Build 54 / Android versionCode 60 / legacy iOS cross-play).
 >
@@ -82,7 +83,9 @@ flowchart LR
 ├─ README.zh-CN.md                         # Project overview (Chinese)
 ├─ docs/
 │  ├─ architecture.md                      # Engineering design, MLOps gate math & release governance
-│  └─ dahlia-telemetry-dashboard.html      # Interactive sanitized telemetry & trajectory report (open in browser)
+│  ├─ Independent-Project-Portfolio.pdf    # 1-page printable English executive portfolio brief (A4)
+│  ├─ dahlia-telemetry-dashboard.html      # Interactive sanitized telemetry & trajectory report
+│  └─ images/                              # Vector SVG telemetry & 15-day MLOps trend charts
 ├─ ai_arena/
 │  ├─ dahlia_learn.py                      # Offline 3D voxel (4x3x4) route transition & player profiling engine
 │  ├─ dahlia_learning_loop.py              # Stratified A/B allocator, paired confidence intervals & auto-rollback
@@ -97,10 +100,13 @@ flowchart LR
 │  └─ RELEASE_RULES.md                     # Multi-agent versioning and verification governance rules
 ├─ server_analytics/
 │  └─ pvp_stats.py                         # Lock-minimized in-memory combat accumulator with WAL SQLite persistence
+├─ release_engineering/
+│  └─ manifest_verifier.py                 # Symlink-safe SHA-256 tree/archive verifier & hermetic audit hook
 └─ tests/
    ├─ test_ai_arena.py                     # Spatial modeling, wire projection, A/B gate, rollback & diagnostics tests
    ├─ test_agent_station.py                # SSH key validation, idempotent release registration & pagination tests
-   └─ test_pvp_stats.py                    # Human/AI split, sniper hit deduplication & multi-account merge tests
+   ├─ test_pvp_stats.py                    # Human/AI split, sniper hit deduplication & multi-account merge tests
+   └─ test_release_engineering.py          # Manifest validation, tamper detection, ZIP determinism & audit hook tests
 ```
 
 ---
@@ -121,6 +127,10 @@ flowchart LR
 ### 3. Server-Authoritative Cross-Platform PvP Analytics (`server_analytics/`)
 - Accumulates match telemetry (held weapon duration, sniper shot cooldowns, 200ms hit deduplication, damage attribution, kill counts) in memory under minimal locking and flushes asynchronously to **SQLite WAL** every 5 seconds, with automatic delta recovery on transient lock contention.
 - Strictly isolates **Human-vs-Human** from **Human-vs-AI** metrics while supporting cross-device account aggregation (PC / Android / iOS).
+
+### 4. Deterministic Release Verification & Hermetic Build Guard (`release_engineering/`)
+- Validates release manifests against path traversal, case-colliding filenames, and symlink escapes before computing canonical sorted-JSON tree SHA-256 digests (`verify_directory`, `verify_archive`).
+- Implements a `sys.addaudithook`-based hermetic build guard (`make_hermetic_audit_hook`) that blocks unauthorized filesystem reads outside whitelisted build inputs at runtime.
 
 ---
 

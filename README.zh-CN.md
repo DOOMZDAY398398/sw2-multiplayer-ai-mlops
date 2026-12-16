@@ -1,7 +1,8 @@
 # 多端兼容联机服务端、AI 遥测 MLOps 与多 Agent 工程协作平台
 
-![Tests](https://img.shields.io/badge/单元测试-7%2F7%20Passing-22c55e)
+![Tests](https://img.shields.io/badge/单元测试-11%2F11%20Passing-22c55e)
 [![Live Dashboard](https://img.shields.io/badge/在线数据看板-GitHub%20Pages-0ea5e9)](https://doomzday398398.github.io/sw2-multiplayer-ai-mlops/)
+[![1页英文简报 PDF](https://img.shields.io/badge/1页英文简报-PDF-f97316)](docs/Independent-Project-Portfolio.pdf)
 
 [English README](README.md) · [在线交互式数据看板](https://doomzday398398.github.io/sw2-multiplayer-ai-mlops/)
 
@@ -22,6 +23,8 @@
    - 每日自动运行 5 地图夜间自对战（如单夜 39 局、304 次阵亡归因），结合分层配对 A/B 置信区间与自动回滚门禁（Champion/Challenger Gate），未证明显著提升绝不盲目上线。
 3. **跨机多 AI Agent 工程协作通信站（`agent_station/`）**：基于 Ed25519 SSH 强制命令 + SQLite 事务账本，跨 Windows / macOS 双机协调多个 AI Agent 分离开发、验证与发版职责，已累计 **1,223 条**可追溯工程流水。
 4. **全平台 PvP 实时战绩统计（`server_analytics/`）**：内存低锁聚合 + 异步 SQLite WAL 落盘，自动区分真人与 AI 对局并支持多端账号合并统计。
+5. **确定性发布校验与构建隔离门禁（`release_engineering/`）**：防路径穿越与符号链接逃逸的 SHA-256 目录/压缩包树哈希校验，以及基于 `sys.addaudithook` 的运行时隔离构建守卫。
+6. **1 页英文项目简报 PDF**：[docs/Independent-Project-Portfolio.pdf](docs/Independent-Project-Portfolio.pdf)（A4 单页排版，可直接用于网申附件或项目佐证）。
 
 ## 本地验证（零第三方依赖，Python 3.10+）
 
